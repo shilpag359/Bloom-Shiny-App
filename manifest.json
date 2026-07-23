@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "locale": "en_IN.UTF-8",
+  "metadata": {
+    "appmode": "python-shiny",
+    "entrypoint": "shiny.express.app:app_2e_py"
+  },
+  "python": {
+    "version": "3.14.2",
+    "package_manager": {
+      "name": "pip",
+      "version": "26.0.1",
+      "package_file": "requirements.txt"
+    }
+  },
+  "environment": {
+    "python": {
+      "requires": "~=3.12.0"
+    }
+  },
+  "files": {
+    "requirements.txt": {
+      "checksum": "29efb91e83074a5a630959f06bfd4d10"
+    },
+    ".python-version": {
+      "checksum": "61939823fbcc7e8de3b61ab105331baf"
+    },
+    "app.py": {
+      "checksum": "069389c886e101147ec6016991c9df83"
+    },
+    "pyproject.toml": {
+      "checksum": "d4d1d9a50db1994880ec84afebc7078f"
+    }
+  }
+}

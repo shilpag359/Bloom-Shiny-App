@@ -1,0 +1,4 @@
+shiny==1.6.0
+shinywidgets
+plotly
+pandas
