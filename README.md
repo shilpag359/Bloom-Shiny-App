@@ -1,4 +1,4 @@
-# 🌸 Bloom — Period & Wellness Tracker
+# Bloom — Period & Wellness Tracker
 
 An interactive Shiny for Python app that helps users understand their menstrual cycle through phase-based tracking, personalized nutrition/movement guidance, and wellness trend analysis.
 
